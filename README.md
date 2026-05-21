@@ -1,0 +1,1 @@
+This project focuses on detecting brain tumors from MRI images using Deep Learning techniques. The model classifies MRI scans into categories such as tumor and no tumor, helping in early diagnosis support for medical imaging analysis.
